@@ -323,16 +323,16 @@ Si riparte! In direzione *Maliq*. Il prima pezzo in uscita dalla città, viaggia
 :::{layout-ncol=2}
 ![Desidera fagioli?](./../photos/2025_albania/day_8/fagioli_maliq.jpg){fig-align="left" width=100%}
 
-![Una breve pista ciclabile](./../photos/2025_albania/day_8/pista_ciclabile.jpg){fig-align="left" width=100%}
+![Breve tratto di pista ciclabile](./../photos/2025_albania/day_8/pista_ciclabile.jpg){fig-align="left" width=100%}
 :::
 
 Da *Maliq* prendiamo la vecchia strada - comunque in ottimo stato, perché asfaltata anch'essa da poco - che in passato collegava *Korçë* con *Tirana*. Ci passano pochissime macchine e fino a *Lozhan* è tutta o in pianura o in discesa. Poi inizia una salita bella ripida, la più ripida delle salite del giro, con tutte le pendenza al 10 %, se si vuole credere ai cartelli. Diventa un po' una battuta tra di noi, perché indipendentemente dalla pendenza, sembra che ci sia stato solo questo cartello a disposizione.
 
-:::{layout-ncol=2}
+
 ![Albero in quota](./../photos/2025_albania/day_8/albero.jpg){fig-align="left" width=100%}
 
 ![Tornanti e pecore](./../photos/2025_albania/day_8/tornanti_e_pecore.jpg){fig-align="left" width=100%}
-:::
+
 
 Dopo una faticosa salita, iniziamo a vedere la diga del *fiume Devoll*, la *diga di Moglice*. Si tratta di una diga enorme, costruita nel 2009 in collaborazione con la Norvegia.
 
@@ -358,7 +358,7 @@ L'alloggio *Hani i Taulant Shahinit* è fantastico, la cena ottima, e il camerie
 :::{layout-ncol=2}
 ![L'Hotel Hani i Taulant Shahinit](./../photos/2025_albania/day_8/hani_i_taulant_shahinit.jpg){fig-align="left" width=100%}
 
-![dal caffè al raki è un attimo ...](./../photos/2025_albania/day_8/raki_caffe.jpg){fig-align="left" width=100%}
+![dal caffè al raki è un attimo](./../photos/2025_albania/day_8/raki_caffe.jpg){fig-align="left" width=100%}
 :::
 
 
@@ -371,11 +371,9 @@ Oggi si riparte in direzione di *Gramsh*. Ci fermiamo a un panificio poco prima 
 
 È una scena alquanto divertente: il proprietario del negozio sta piastrellando gli scalini che vi conducono, poi c'è un *Umarell* albanese che scuote la testa quando ci vede arrivare in bici e il meccanico, chiamato sul momento, il quale dotato di una serie di strumenti pazzeschi riesce a raddrizzare la ruota e cambiare il raggio. Costo totale: 5 euro.
 
-:::{layout-ncol=2}
 ![Pit stop con umarell](./../photos/2025_albania/day_9/pit_stop_umarell.jpg){fig-align="left" width=100%}
 
 ![e piastrellatore all'opera](./../photos/2025_albania/day_9/piastrellamento.jpg){fig-align="left" width=100%}
-:::
 
 Arriviamo a una seconda enorme diga, la *diga di Banja*. Scopriamo poi che l'Albania copre il 90 % del fabbisogno energetico del Paese proprio grazie all'energia prodotta con l'idroelettrico.
 
@@ -389,7 +387,8 @@ Decidiamo quindi di tornare indietro un pezzetto, fino a *Cerrik*, e di passare 
 
 :::{layout-ncol=2}
 ![Limone fiorito](./../photos/2025_albania/day_9/limone_fiorito.jpg){fig-align="left" width=100%}
-![dell'ostello di Elbasan](./../photos/2025_albania/day_9/giardino_ostello.jpg){fig-align="left" width=100%}
+
+![Il giardino dell'ostello](./../photos/2025_albania/day_9/giardino_ostello.jpg){fig-align="right" width=100%}
 :::
 
 ![Negozio-garage](./../photos/2025_albania/day_9/negozio_garage.jpg){fig-align="left" width=100%}
@@ -411,12 +410,10 @@ All'altezza di *Mollas* ci fermiamo per una pausa caffè e byrek, spendiamo la m
 
 Anche quest'area è caraterizzata da un'agricoltura intensiva come non l'abbiamo ancora vista in Albania: ettari ed ettari di serre con dentro pomodori, peperoni e zucchine, già mature a inizio maggio. È sempre qui che vediamo i primi magazzini che vendono fitofarmaci e un cartello pubblicitario dlela Monsanto; poco dopo passiamo davanti a un campo sperimentale di ingegneria genetica.
 
-:::{layout-ncol=3}
-![Tombe, ](./../photos/2025_albania/day_10/petrolio_cimitero.jpg){fig-align="left" width=100%}
+:::{layout-ncol=2}
+![Tombe ](./../photos/2025_albania/day_10/petrolio_cimitero.jpg){fig-align="left" width=100%}
 
-![petrolio](./../photos/2025_albania/day_10/pompa_petrolio.jpg){fig-align="left" width=100%}
-
-![e lo Stato](./../photos/2025_albania/day_10/azienda_petrolifera.jpg){fig-align="left" width=100%}
+![e petrolio](./../photos/2025_albania/day_10/pompa_petrolio.jpg){fig-align="left" width=100%}
 :::
 
 Le strada da *Mollas* fino a poco prima di Berat sono molto tranquille, il traffico comincia a diventare più intenso man mano che ci avviciniamo a *Berat*.
@@ -425,28 +422,28 @@ Questo, in linea generale, vale un po' per tutta l'Albania. In entrata e in usci
 
 Ci fermiamo a scattare qualche foto delle case al contempo abitate e in costruzione. Ci sembra che ogni albanese abbia ancora qualche progetto edilizio nel cassetto.
 
-![Case in costruzione](./../photos/2025_albania/day_10/casa_in_costruzione.jpg){fig-align="left" width=100%}
+![](./../photos/2025_albania/day_10/casa_in_costruzione.jpg){fig-align="left" width=100%}
 ![Case in costruzione](./../photos/2025_albania/day_10/casa_in_costruzione_2.jpg){fig-align="left" width=100%}
 
 Arriviamo al B&B Veranda di Berat prima del previsto; il proprietario è molto disponibile e ci spiega quali zona della città visitare nel pomeriggio a nostra disposizione. Il bed and breakfast è molto pulito, semplice, con un bellissimo giardino, e si trova appena fuori dal centro. Lo consiglio!
 
 A piedi ci avviamo verso il centro storico con le sue case caratteristiche e in direzione del castello. La salita è erta, e, una volta tornati giù abbiamo le gambe che fanno "Giacomo Giacomo".
 
-![Una delle meraviglie di Berat](./../photos/2025_albania/day_10/meraviglie_di_berat.jpg){fig-align="left" width=100%}
+![Una delle meraviglie di Berat](./../photos/2025_albania/day_10/meraviglie_di_berat.jpg){fig-align="left" width=50%}
 
 :::{layout-ncol="2"}
-![Sopra Berat](./../photos/2025_albania/day_10/sopra_berat.jpg){fig-align="left" width=100%}
+![Sopra i tetti di Berat](./../photos/2025_albania/day_10/sopra_berat.jpg){fig-align="left" width=100%}
 
-![Berat dall'alto](./../photos/2025_albania/day_10/berat_alto.jpg){fig-align="left" width=100%}
+![](./../photos/2025_albania/day_10/berat_alto.jpg){fig-align="left" width=100%}
 :::
 
 
 Berat, patrimonio dell'umanità dell'Unesco, è molto bella, e piena di gioielli di altri tempi. Ci sono varie moschee e chiese di epoca bizantina, putroppo non tutte visitabili. Ceniamo da "Klea", un ristorante consigliato dal proprietario del B&B. Mangiamo bene e assaggiamo anche una nuova birra, la Peja.
 
 :::{layout-ncol="2"}
-![Famiglia a Berat](./../photos/2025_albania/day_10/nonni_a_berat.jpg){fig-align="left" width=100%}
+![](./../photos/2025_albania/day_10/nonni_a_berat.jpg){fig-align="left" width=100%}
 
-![Berat by night](./../photos/2025_albania/day_10/berat_by_night.jpg){fig-align="left" width=100%}
+![Scatti di Berat](./../photos/2025_albania/day_10/berat_by_night.jpg){fig-align="left" width=100%}
 :::
 
 ![Il ponte di Berat](./../photos/2025_albania/day_10/ponte_di_berat.jpg){fig-align="left" width=100%}
@@ -470,12 +467,12 @@ Da Babuje in poi entriamo in laguna e non c'è quasi più nessuno. La strada sul
 
 A Kemishtaj ci fermiamo alla pasticceria e mangiamo un ottimo dolce, tipo brownie inzuppato in acqua e miele, due ottimi trileche e due byrek, per il modico prezzo di 280 lek.
 
-![Il trileche e altre leccornie](./../photos/2025_albania/day_11/leccornie.jpg){fig-align="left" width=100%}
+![Il trileche e altre leccornie](./../photos/2025_albania/day_11/leccornie.jpg){fig-align="left" width=50%}
 
 La sera arriviamo al campeggio "Fattoria Rosaku e Mengjesit" poco più a sud di *Divjake*, a Meze, in campeggio c'è già una coppia di pensionati tedeschi, Iris e Clemens, di Duisburg che stanno tornando in Germania dopo un mese trascorso in Grecia.
 A cena "oche arrosto", riso allo zafferano e un ottimo dolce a base di uova di cui non ricordo il nome. Clemens ci invita ad aprire con loro la bottiglia di vino regalatagli dal propietario del campeggio. Prima che gliela reglasse aveva dovuto fargli un video promozionale in tedesco, pur non essendo molto convinto della provenienza del vino, a quanto pare doveva trattarsi di un Merlot, perché ad attaccarci sopra l'etichetta era stato lo stesso proprietario. Avendolo assaggiato, non potevamo che dargli ragione e brindarci su!
 
-![Vino e oche](./../photos/2025_albania/day_11/vino_e_oche.jpg){fig-align="left" width=100%}
+![Vino alle oche](./../photos/2025_albania/day_11/vino_e_oche.jpg){fig-align="left" width=50%}
 
 Alle 7 di sera iniziano a gracchiare le rane, fanno un casino della madonna - ci diciamo che le oche per fortuna a quest'ora dormono già... Il giorno dopo scopriamo che gli unici animali che vediamo nelle vicinanze sono delle galline con le piume bianche. Chissà se questo posto ha mai visto delle vere oche!
 
@@ -499,14 +496,16 @@ Dopo aver visto le montagne dell'entroterra ed essere entrati in contatto con la
 
 Ci fermiamo brevemente nel centro città, per una tappa a quella che Internet chiama la migliore byrekeria di Durazzo, "Bule's Best Byrek". Forse nel frattempo ha cambiato nome, perché c'è scritto solo "Fast food and bread", ma il byrek rimane buonissimo, forse il migliore (e certamente l'ultimo) del viaggio.
 
+:::{layout-ncol="2"}
 ![Impressioni da Durazzo](./../photos/2025_albania/day_13/vela_sotto_durazzo.jpg){fig-align="left" width=100%}
 ![](./../photos/2025_albania/day_13/vela_durazzo.jpg){fig-align="right" width=100%}
+:::
 
 Oggi da Durazzo parte il giro d'Italia e noi riusciamo a vederlo dal vivo proprio poco prima di salire sul traghetto. La città è in vena di festeggiare e di fare il tifo ai campioni, e anche per me, che non ho mai visto una partenza dal vivo, è un'esperienza emozionante.
 
-![La partenza del Giro d'Italia 2025](./../photos/2025_albania/day_13/partenza_giro.jpg){fig-align="left" width=100%}
+![La partenza del Giro d'Italia 2025](./../photos/2025_albania/day_13/paracarro.jpg){fig-align="left" width=100%}
 
-![](./../photos/2025_albania/day_13/paracarro.jpg){fig-align="right" width=100%}
+![](./../photos/2025_albania/day_13/partenza_giro.jpg){fig-align="right" width=100%}
 
 Gli albanesi e i fan arrivati da tutto il mondo sventolano le loro bandiere. Le più comuni sono la bandiera albanese e quella italiana. Di fronte a noi, lungo l'altro bordo della strada, c'è una scolaresca, i bambini avranno tutti sui otto nove anni, quasi tutti muniti della bandiera albanese, tranne un bimbo che sventola con entusiamo una bandiera con su scritto "Albania. Unione europea 2030."
 
